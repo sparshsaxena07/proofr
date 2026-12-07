@@ -1,0 +1,84 @@
+# Environment variables and local secrets
+.env
+.env.*
+!.env.example
+!**/.env.example
+
+# Private keys, certificates, credentials, and token files
+*.pem
+*.key
+*.p12
+*.pfx
+*.crt
+*.cer
+credentials/
+secrets/
+tokens/
+
+# Python backend environments, caches, and generated artifacts
+**/__pycache__/
+*.py[cod]
+*$py.class
+**/.venv/
+**/venv/
+**/env/
+**/.pytest_cache/
+**/.mypy_cache/
+**/.ruff_cache/
+.coverage
+.coverage.*
+coverage.xml
+htmlcov/
+**/htmlcov/
+pytestdebug.log
+
+# React/Vite frontend dependencies, builds, and coverage
+**/node_modules/
+**/dist/
+**/build/
+**/.vite/
+coverage/
+**/coverage/
+
+# Operating system and IDE files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Local databases, logs, temporary files, and backups
+*.db
+*.sqlite
+*.sqlite3
+*.log
+*.tmp
+*.temp
+*.bak
+*.backup
+*.dump
+*.sql.gz
+*.zip
+
+# Local uploads, resumes, and generated storage
+**/storage/
+**/uploads/
+*.pdf
+
+# Local datasets may contain researched contact or personal data.
+# Keep sanitized/public sample data in a separate explicitly tracked path.
+backend/data/*.csv
+
+# Generated model and dependency caches
+**/.cache/
+**/cache/
+**/.huggingface/
+**/huggingface/
+*.safetensors
+*.ckpt
+*.pth
+*.onnx
+
+# Docker/local environment overrides
+docker-compose.override.yml
+docker-compose.*.yml
+!.docker-compose.example.yml
